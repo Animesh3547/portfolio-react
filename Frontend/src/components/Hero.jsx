@@ -11,7 +11,7 @@ function Hero() {
       <div className="container">
 
         <img
-          src="https://avatars.githubusercontent.com/u/9919?v=4"
+          // src="https://avatars.githubusercontent.com/u/9919?v=4"
           alt="Profile"
           className="profile-pic"
           style={{
@@ -23,10 +23,11 @@ function Hero() {
 
         <h2>Hi, I'm Animesh Singh</h2>
 <p>
-  Mechanical + AI Engineer | Simulation, Digital Twin, and Intelligent Systems
+  Mechanical Engineer | Intelligent Monitoring Systems & Cyber-Physical Engineering
 </p>
+
 <p className="hero-sub">
-  Building systems that combine physics, data, and intelligence for real-world applications
+  Building machine condition monitoring, industrial monitoring, and physics-guided intelligent systems.
 </p>
 
         <a href="#projects" className="btn">

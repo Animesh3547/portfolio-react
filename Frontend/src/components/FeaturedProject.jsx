@@ -13,147 +13,187 @@ function FeaturedProjects() {
   return (
     <motion.section
       className="featured"
-      variants={fadeInUp}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.2 }}
+      // variants={fadeInUp}
+      // initial="hidden"
+      // whileInView="show"
+      // viewport={{ once: true, amount: 0.2 }}
     >
       <div className="container">
 
         <h3>Featured Engineering Projects</h3>
 
+        {/* MACHINE CONDITION MONITORING SYSTEM */}
+
+<div className="featured-card">
+
+  <h4>Machine Condition Monitoring System</h4>
+
+  <p className="featured-desc">
+    Physics-guided machine condition monitoring system using vibration analysis, anomaly detection, bearing diagnostics, and health tracking.
+  </p>
+
+    <div className="image-wrapper">
+
+
+<img
+    src="/images/architecture.png"
+  alt="Condition Monitoring Architecture"
+  className="featured-img architecture-img"
+/>
+
+  </div>
+
+  <div className="featured-block">
+    <h5>Key Features</h5>
+
+<p>
+  • FFT Analysis<br/>
+  • Envelope Analysis<br/>
+  • Bearing Fault Diagnostics (BPFO, BPFI, BSF, FTF)<br/>
+  • Isolation Forest Anomaly Detection<br/>
+  • Temporal Persistence Verification<br/>
+  • Health Score & Trend Monitoring<br/>
+  • Streamlit Dashboard
+</p>
+
+
+  </div>
+
+  <div className="featured-block">
+    <h5>Technology Stack</h5>
+
+<p>
+  Python • NumPy • SciPy • Scikit-Learn • Streamlit
+</p>
+
+
+  </div>
+
+  <div className="featured-block">
+    <h5>Repository</h5>
+
+
+<a
+  href="https://github.com/Animesh3547/Tier3_PdM_System"
+  target="_blank"
+  rel="noreferrer"
+>
+  View GitHub Repository
+</a>
+
+
+  </div>
+
+
+
+<h5>Dashboard Outputs</h5>
+
+<div className="dashboard-grid">
+
+  <div className="dashboard-item">
+    <img
+      src="/images/dashboard_overview.png"
+      alt="Dashboard Overview"
+      className="featured-img"
+    />
+    <p>Overview Dashboard</p>
+  </div>
+
+  <div className="dashboard-item">
+    <img
+      src="/images/fft_analysis.png"
+      alt="FFT Analysis"
+      className="featured-img"
+    />
+    <p>FFT Analysis</p>
+  </div>
+
+  <div className="dashboard-item">
+    <img
+      src="/images/envelope_analysis.png"
+      alt="Envelope Analysis"
+      className="featured-img"
+    />
+    <p>Envelope Spectrum Analysis</p>
+  </div>
+
+  <div className="dashboard-item">
+    <img
+      src="/images/trend_monitoring.png"
+      alt="Trend Monitoring"
+      className="featured-img"
+    />
+    <p>Trend Monitoring</p>
+  </div>
+
+</div>
+
+</div>
+
+
         {/* DIGITAL TWIN PROJECT */}
         <div className="featured-card">
 
-          <h4>Data-Driven Digital Twin for Smart Exhaust System</h4>
+<h4>Industrial Asset Monitoring Platform</h4>
 
-          <p className="featured-desc">
-            Real-time monitoring and control system integrating ESP32-based 
-            sensor data with a full-stack web dashboard for visualization, 
-            logging, and system status tracking.
-          </p>
+<p className="featured-desc">
+ESP32-based monitoring platform integrating sensor acquisition,
+backend processing, data logging, and dashboard visualization.
+</p>
 
-          <div className="featured-block">
-            <h5>Problem</h5>
-            <p>
-              Conventional exhaust systems lack real-time monitoring, fault detection,
-              and predictive maintenance, leading to inefficiency and delayed response 
-              to hazards like smoke or fire.
-            </p>
-          </div>
+<div className="featured-block">
+  <h5>Key Features</h5>
 
-          <div className="featured-block">
-            <h5>Approach</h5>
-            <p>
-              Built a full-stack system where sensor data is transmitted from ESP32 
-              to a backend server and visualized on a web dashboard. Implemented 
-              real-time monitoring, automated control logic, and system logging.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>My Contribution</h5>
-            <p>
-              Developed backend data pipeline and frontend dashboard for real-time 
-              visualization and monitoring. Designed system architecture for data flow.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>What Makes It Strong</h5>
-            <p>
-              Implements a data-driven digital twin approach by reflecting real-world system behavior 
-              in a web interface, with future ML integration for predictive maintenance 
-              and intelligent control.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>Status & Future Work</h5>
-            <p>
-              Currently functional with real-time monitoring and control. Future work 
-              includes ML-based prediction of system health and remaining life of components.
-               
-            </p>
-            <div>
-              <a href="https://drp-project-topaz.vercel.app/" target="_blank" rel="noreferrer">
-        View Project
-      </a>
-            </div>
-            
-                      <div className="image-wrapper">
-          <img 
-  src="/images/dash.jpeg" 
-  alt="Digital Twin Dashboard"
-  className="featured-img"
-/>
-<img 
-  src="/images/dashboard.jpeg" 
-  alt="Digital Twin Dashboard"
-  className="featured-img"
-/>
+  <p>
+    • Real-Time Sensor Monitoring<br/>
+    • ESP32 Data Acquisition<br/>
+    • Dashboard Visualization<br/>
+    • Data Logging<br/>
+    • Automated Control Logic<br/>
+    • Backend API Integration
+  </p>
 </div>
-          </div>
+
+<div className="featured-block">
+  <h5>Technology Stack</h5>
+
+  <p>
+    ESP32 • React • Node.js • Express • MongoDB
+  </p>
+</div>
+
+<div className="featured-block">
+  <h5>Project Link</h5>
+
+  <a
+    href="https://drp-project-topaz.vercel.app/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    View Live Dashboard
+  </a>
+</div>
+
+<h5>Dashboard Output</h5>
+
+<div className="industrial-dashboard-container">
+
+  <img
+    src="/images/industrial_asset_dashboard_1.png"
+    alt="Industrial Monitoring Dashboard"
+    className="industrial-dashboard-img"
+  />
+
+  <p className="dashboard-caption">
+    Real-Time Monitoring Dashboard
+  </p>
+
+</div>
+
 
         </div>
 
-        {/* SMA PROJECT */}
-        <div className="featured-card">
-
-          <h4>SMA-Actuated Propeller Pitch Control System</h4>
-
-          <p className="featured-desc">
-            Designing an SMA-actuated mechanism to dynamically adjust propeller 
-            blade pitch for maintaining thrust and improving efficiency under 
-            varying air density conditions.
-          </p>
-
-          <div className="featured-block">
-            <h5>Problem</h5>
-            <p>
-              Conventional propellers rely on fixed pitch or complex mechanical 
-              systems, leading to inefficiency and increased system complexity 
-              under varying altitude conditions.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>Approach</h5>
-            <p>
-              Developed mathematical models and ML-based analysis (Linear Regression, 
-              Random Forest) to study relationships between pitch angle, air density, 
-              temperature, and thrust. Investigated SMA actuation using Joule heating 
-              and thermal behavior.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>What Makes It Unique</h5>
-            <p>
-              Replaces traditional motor/gear-based pitch control with lightweight 
-              SMA actuation, integrating aerodynamics, thermodynamics, and machine 
-              learning for adaptive propulsion systems.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>Status</h5>
-            <p>
-              Currently in modeling and research phase. Simulation and validation 
-              are in progress; no physical prototype developed yet.
-            </p>
-          </div>
-
-          <div className="featured-block">
-            <h5>Next Steps</h5>
-            <p>
-              Improve physics-based models, enhance ML predictions, and validate 
-              system performance through simulation before moving toward 
-              implementation.
-            </p>
-          </div>
-
-        </div>
+      
 
       </div>
     </motion.section>

@@ -42,18 +42,21 @@ function About() {
         <h3>About Me</h3>
 
         
-       <p>
-  I am a Mechanical Engineering student focused on building intelligent engineering systems by combining simulation, machine learning, and real-world data integration. 
+  <p>
+  I am a Mechanical Engineering student interested in building intelligent engineering systems that combine physical understanding with data-driven decision making.
+</p>
 
-  My work spans propulsion systems, digital twin architectures, and data-driven optimization of mechanical systems. I aim to develop solutions that bridge physical systems with computational intelligence.
+<p>
+  My current work focuses on machine condition monitoring, industrial monitoring systems, signal processing, and physics-guided machine learning. Through projects involving vibration analysis, predictive maintenance, sensor integration, and engineering software, I aim to bridge mechanical systems with computational intelligence and cyber-physical systems.
 </p>
 
          <h4>Core Focus</h4>
 <ul className="focus-list">
-  <li>Simulation and Modeling (CFD / System Models)</li>
-  <li>Machine Learning for Engineering Systems</li>
-  <li>Digital Twin and Data-Driven Systems</li>
-  <li>Propulsion and Aerodynamics</li>
+  <li>Machine Condition Monitoring</li>
+  <li>Industrial Monitoring Systems</li>
+  <li>Signal Processing & Diagnostics</li>
+  <li>Physics-Guided Machine Learning</li>
+  <li>Cyber-Physical Systems</li>
 </ul>
 
         <div className="profiles">

@@ -1,38 +1,22 @@
 export const projects = [
- {
-    title: "Smart_Exhaust_System",
-    description: "Data driven digital-twin dashboard",
-    link: "https://drp-project-topaz.vercel.app/"
-  },
+{
+title: "Machine Condition Monitoring System",
+description:
+"Physics-guided predictive maintenance framework using vibration analysis, FFT, envelope analysis, bearing diagnostics, anomaly detection, and health trend monitoring.",
+link: "https://github.com/Animesh3547/Tier3_PdM_System"
+},
 
-  // {
-  //   title: "Tic-Tac-Toe",
-  //   description: "Experimental game to learn JS logic.",
-  //   link: "https://fluffy-marshmallow3.netlify.app/"
-  // },
-  //  {
-  //   title: "Stone Paper Scissors",
-  //   description: "Basic JS game.",
-  //   link: "https://fluffy-marshmallow1.netlify.app/"
-  // },
-  // {
-  //   title: "Currency Converter",
-  //   description: "Uses API to fetch currency rates.",
-  //   link: "https://fluffy-marshmallow2.netlify.app/"
-  // },
-  {
-    title: "Amazon Clone",
-    description: "UI clone to understand layouts.",
-    link: "https://amazonclone-olive.vercel.app/"
-  },
-  {
-    title: "Netflix Clone",
-    description: "Responsive UI with JS enhancements.",
-    link: "https://some-clones-if2r.vercel.app/"
-  },
-  {
-    title: "Spotify Clone",
-    description: "Responsive and functional UI.",
-    link: "https://spotify-clone-nine-flame-64.vercel.app/"
-  }
+{
+title: "Industrial Asset Monitoring Platform",
+description:
+"ESP32-based real-time monitoring platform with sensor acquisition, backend processing, data logging, and dashboard visualization.",
+link: "https://drp-project-topaz.vercel.app/"
+},
+
+{
+title: "Adaptive SMA Propeller Pitch Control",
+description:
+"Research prototype combining SMA actuation, physics-based modeling, synthetic dataset generation, and machine learning to investigate adaptive propeller pitch optimization under varying altitude and air-density conditions.",
+link: "https://github.com/Animesh3547/ML_Surrogate"
+}
 ];

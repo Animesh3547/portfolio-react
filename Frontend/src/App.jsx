@@ -5,6 +5,7 @@ import Projects  from "./components/Projects";
 import Contact from "./components/Contact";
 import Engineering from "./components/Engineering";
 import FeaturedProject from "./components/FeaturedProject";
+import ResearchPrototypes from "./components/ResearchPrototypes";
 
 
 import {useState} from "react";
@@ -22,6 +23,7 @@ function App() {
       <About />
       <Engineering />
       <FeaturedProject />
+      <ResearchPrototypes />
       <Projects />
       <Contact />
     </div>

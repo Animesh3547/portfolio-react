@@ -11,28 +11,29 @@ const fadeInUp = {
 };
 
 function Engineering() {
- const focusAreas = [
-  {
-    title: "Aerodynamics",
-    desc: "Understanding lift, drag, and flow behavior. Target: CFD simulation and airfoil analysis."
-  },
-  {
-    title: "Propulsion Systems",
-    desc: "Exploring thrust generation and actuation systems including SMA-based mechanisms."
-  },
-  {
-    title: "Simulation (CFD/FEA)",
-    desc: "Learning numerical methods to simulate real-world mechanical systems."
-  },
-  {
-    title: "Machine Learning",
-    desc: "Applying ML to engineering data, prediction, and simulation optimization."
-  },
-  {
-    title: "Digital Twin Systems",
-    desc: "Connecting real-world data with simulation models for intelligent systems."
-  }
+const focusAreas = [
+{
+title: "Machine Condition Monitoring",
+desc: "Monitoring rotating machinery using vibration analysis, fault diagnostics, and health assessment techniques."
+},
+{
+title: "Industrial Monitoring Systems",
+desc: "Developing sensor-driven systems for real-time monitoring, visualization, and operational awareness."
+},
+{
+title: "Signal Processing",
+desc: "Applying FFT, envelope analysis, feature extraction, and diagnostic methods to engineering signals."
+},
+{
+title: "Physics-Guided Machine Learning",
+desc: "Combining engineering knowledge with data-driven methods for interpretable monitoring and decision support."
+},
+{
+title: "Cyber-Physical Systems",
+desc: "Integrating physical assets, sensors, software, and analytics into intelligent engineering systems."
+}
 ];
+
 
   return (
     <motion.section className="engineering"
