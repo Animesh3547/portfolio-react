@@ -3,21 +3,23 @@ import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
 
 const fadeInUp = {
-  hidden: { opacity: 0, y: 40 },
+  hidden: { opacity: 0, y: 20 },
   show: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6 }
+    transition: { duration: 0.5 }
   }
 };
 
 function Projects() {
   return (
-    <motion.section id="projects" className="projects"
-    variants={fadeInUp}
-  initial="hidden"
-  whileInView="show"
-  viewport={{ once: true, amount: 0.2 }}
+    <motion.section
+      id="projects"
+      className="projects"
+      variants={fadeInUp}
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, amount: 0.2 }}
     >
       <div className="container">
         <h3>Projects</h3>
@@ -27,7 +29,6 @@ function Projects() {
             <ProjectCard key={project.title} {...project} />
           ))}
         </div>
-
       </div>
     </motion.section>
   );

@@ -2,11 +2,11 @@ import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 const fadeInUp = {
-  hidden: { opacity: 0, y: 40 },
+  hidden: { opacity: 0, y: 20 },
   show: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6 }
+    transition: { duration: 0.5 }
   }
 };
 
@@ -31,33 +31,34 @@ function About() {
 
   return (
     <motion.section
-  id="about"
-  className="about"
-  variants={fadeInUp}
-  initial="hidden"
-  whileInView="show"
-  viewport={{ once: true, amount: 0.2 }}
->
+      id="about"
+      className="about"
+      variants={fadeInUp}
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="container">
         <h3>About Me</h3>
 
-        
-  <p>
-  I am a Mechanical Engineering student interested in building intelligent engineering systems that combine physical understanding with data-driven decision making.
-</p>
+        <div className="about-desc">
+          <p>
+            I am a Mechanical Engineering student interested in building intelligent engineering systems that combine physical understanding with data-driven decision making.
+          </p>
 
-<p>
-  My current work focuses on machine condition monitoring, industrial monitoring systems, signal processing, and physics-guided machine learning. Through projects involving vibration analysis, predictive maintenance, sensor integration, and engineering software, I aim to bridge mechanical systems with computational intelligence and cyber-physical systems.
-</p>
+          <p>
+            My current work focuses on machine condition monitoring, industrial monitoring systems, signal processing, and physics-guided machine learning. Through projects involving vibration analysis, predictive maintenance, sensor integration, and engineering software, I aim to bridge mechanical systems with computational intelligence and cyber-physical systems.
+          </p>
+        </div>
 
-         <h4>Core Focus</h4>
-<ul className="focus-list">
-  <li>Machine Condition Monitoring</li>
-  <li>Industrial Monitoring Systems</li>
-  <li>Signal Processing & Diagnostics</li>
-  <li>Physics-Guided Machine Learning</li>
-  <li>Cyber-Physical Systems</li>
-</ul>
+        <h4>Core Focus</h4>
+        <ul className="focus-list">
+          <li>Machine Condition Monitoring</li>
+          <li>Industrial Monitoring Systems</li>
+          <li>Signal Processing & Diagnostics</li>
+          <li>Physics-Guided Machine Learning</li>
+          <li>Cyber-Physical Systems</li>
+        </ul>
 
         <div className="profiles">
           <h4>Find me on</h4>
@@ -72,7 +73,6 @@ function About() {
               </li>
             ))}
           </ul>
-
         </div>
       </div>
     </motion.section>
