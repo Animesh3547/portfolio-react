@@ -41,19 +41,38 @@ function Contact() {
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <div className="container contact-container">
-        <h3>Contact Me</h3>
+      <div className="container">
+        <div className="wg-row">
+          <div className="section-heading-col">
+            <h3>Contact Me</h3>
+          </div>
+
+          <div className="section-content-col contact-container">
+            <p className="contact-note">
+              For research collaborations, lab inquiries, or feedback, connect directly via{" "}
+              <a href="https://linkedin.com/in/animesh-singh-ab1353366" target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>{" "}
+              or{" "}
+              <a href="https://github.com/Animesh3547" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              , or leave a note below.
+            </p>
 
         {submitted ? (
           <div style={{
             padding: "16px",
             backgroundColor: "var(--accent-subtle)",
             border: "1px solid var(--accent)",
-            borderRadius: "6px",
+            borderRadius: "4px",
             color: "var(--text)",
             fontSize: "0.95rem"
           }}>
-            Thank you for reaching out. Your message has been logged.
+            Thank you. This preview form records messages locally in your browser—for direct replies, please reach out via{" "}
+            <a href="https://linkedin.com/in/animesh-singh-ab1353366" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>.
           </div>
         ) : (
           <form onSubmit={handleSubmit}>
@@ -86,6 +105,8 @@ function Contact() {
             <button type="submit">Send Message</button>
           </form>
         )}
+          </div>
+        </div>
       </div>
     </motion.section>
   );

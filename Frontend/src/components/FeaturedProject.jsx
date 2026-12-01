@@ -32,10 +32,14 @@ function FeaturedProjects() {
       viewport={{ once: true, amount: 0.1 }}
     >
       <div className="container">
-        <h3>Featured Engineering Projects</h3>
+        <div className="wg-row">
+          <div className="section-heading-col">
+            <h3>Featured Engineering Projects</h3>
+          </div>
 
-        {/* MACHINE CONDITION MONITORING SYSTEM */}
-        <div className="featured-card">
+          <div className="section-content-col">
+            {/* MACHINE CONDITION MONITORING SYSTEM */}
+            <div className="featured-card">
           <div className="card-top-meta">
             <span className="card-badge">TIER-3 DIAGNOSTIC SYSTEM</span>
             <a
@@ -70,35 +74,39 @@ function FeaturedProjects() {
             />
           </div>
 
-          <div className="featured-block">
-            <h5>Key Features</h5>
-            <p>
-              • FFT Analysis<br/>
-              • Envelope Analysis<br/>
-              • Bearing Fault Diagnostics (BPFO, BPFI, BSF, FTF)<br/>
-              • Isolation Forest Anomaly Detection<br/>
-              • Temporal Persistence Verification<br/>
-              • Health Score & Trend Monitoring<br/>
-              • Streamlit Dashboard
-            </p>
-          </div>
+          <div className="featured-summary-grid">
+            <div className="featured-block">
+              <h5>Key Features</h5>
+              <p>
+                • FFT Analysis<br/>
+                • Envelope Analysis<br/>
+                • Bearing Fault Diagnostics (BPFO, BPFI, BSF, FTF)<br/>
+                • Isolation Forest Anomaly Detection<br/>
+                • Temporal Persistence Verification<br/>
+                • Health Score &amp; Trend Monitoring<br/>
+                • Streamlit Dashboard
+              </p>
+            </div>
 
-          <div className="featured-block">
-            <h5>Technology Stack</h5>
-            <p>
-              Python • NumPy • SciPy • Scikit-Learn • Streamlit
-            </p>
-          </div>
+            <div className="featured-summary-meta">
+              <div className="featured-block">
+                <h5>Technology Stack</h5>
+                <p>
+                  Python • NumPy • SciPy • Scikit-Learn • Streamlit
+                </p>
+              </div>
 
-          <div className="featured-block">
-            <h5>Repository</h5>
-            <a
-              href="https://github.com/Animesh3547/Tier3_PdM_System"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View GitHub Repository →
-            </a>
+              <div className="featured-block">
+                <h5>Repository</h5>
+                <a
+                  href="https://github.com/Animesh3547/Tier3_PdM_System"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View GitHub Repository →
+                </a>
+              </div>
+            </div>
           </div>
 
           <h5 style={{ marginTop: "28px" }}>Dashboard Outputs</h5>
@@ -179,34 +187,38 @@ function FeaturedProjects() {
             backend processing, data logging, and dashboard visualization.
           </p>
 
-          <div className="featured-block" style={{ borderTop: "none", paddingTop: 0 }}>
-            <h5>Key Features</h5>
-            <p>
-              • Real-Time Sensor Monitoring<br/>
-              • ESP32 Data Acquisition<br/>
-              • Dashboard Visualization<br/>
-              • Data Logging<br/>
-              • Automated Control Logic<br/>
-              • Backend API Integration
-            </p>
-          </div>
+          <div className="featured-summary-grid">
+            <div className="featured-block">
+              <h5>Key Features</h5>
+              <p>
+                • Real-Time Sensor Monitoring<br/>
+                • ESP32 Data Acquisition<br/>
+                • Dashboard Visualization<br/>
+                • Data Logging<br/>
+                • Automated Control Logic<br/>
+                • Backend API Integration
+              </p>
+            </div>
 
-          <div className="featured-block">
-            <h5>Technology Stack</h5>
-            <p>
-              ESP32 • React • Node.js • Express • MongoDB
-            </p>
-          </div>
+            <div className="featured-summary-meta">
+              <div className="featured-block">
+                <h5>Technology Stack</h5>
+                <p>
+                  ESP32 • React • Node.js • Express • MongoDB
+                </p>
+              </div>
 
-          <div className="featured-block">
-            <h5>Project Link</h5>
-            <a
-              href="https://drp-project-topaz.vercel.app/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Live Dashboard →
-            </a>
+              <div className="featured-block">
+                <h5>Project Link</h5>
+                <a
+                  href="https://drp-project-topaz.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View Live Dashboard →
+                </a>
+              </div>
+            </div>
           </div>
 
           <h5 style={{ marginTop: "28px" }}>Dashboard Output</h5>
@@ -227,6 +239,8 @@ function FeaturedProjects() {
           </div>
         </div>
 
+          </div>
+        </div>
       </div>
 
       {/* High-Resolution Scientific Image Lightbox Modal */}

@@ -29,8 +29,7 @@ function Navbar({ toggleTheme, theme }) {
     { label: "About", href: "#about" },
     { label: "Engineering Focus", href: "#engineering" },
     { label: "Featured Systems", href: "#featured" },
-    { label: "Research Prototypes", href: "#research" },
-    { label: "Projects", href: "#projects" },
+    { label: "Research Prototype", href: "#research" },
     { label: "Contact", href: "#contact" }
   ];
 
@@ -39,7 +38,7 @@ function Navbar({ toggleTheme, theme }) {
       <header className="navbar">
         <div className="navbar-inner container">
 
-          {/* Left section: Hamburger button & Brand title */}
+          {/* Left section: Hamburger button, Brand title & Desktop Nav */}
           <div className="navbar-left">
             <button
               className="sidebar-toggle-btn"
@@ -54,28 +53,46 @@ function Navbar({ toggleTheme, theme }) {
               <a href="#" className="brand-link">
                 <h3>Animesh</h3>
               </a>
-              <span className="nav-sub">IIITDM Kurnool · CPS & Rotatory Dynamics</span>
             </div>
+
+            <nav className="desktop-nav">
+              <ul className="nav-links">
+                {navItems.map((item) => (
+                  <li key={item.href}>
+                    <a href={item.href}>{item.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
 
-          {/* Desktop Navigation Links */}
-          <nav className="desktop-nav">
-            <ul className="nav-links">
-              {navItems.map((item) => (
-                <li key={item.href}>
-                  <a href={item.href}>{item.label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Right section: Theme Toggle Icon */}
+          {/* Right section: Compact Social Icons & Theme Toggle Icon */}
           <div className="navbar-actions">
+            <a
+              href="https://github.com/Animesh3547"
+              target="_blank"
+              rel="noreferrer"
+              className="nav-social-icon"
+              aria-label="GitHub Profile"
+              title="GitHub"
+            >
+              <FiGithub />
+            </a>
+            <a
+              href="https://linkedin.com/in/animesh-singh-ab1353366"
+              target="_blank"
+              rel="noreferrer"
+              className="nav-social-icon"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <FiLinkedin />
+            </a>
             <button
               className="theme-icon-btn"
               onClick={toggleTheme}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+              title={theme === "dark" ? "Toggle dark mode" : "Toggle dark mode"}
             >
               {theme === "dark" ? (
                 <FiSun className="theme-icon sun" />

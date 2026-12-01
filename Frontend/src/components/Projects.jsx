@@ -22,12 +22,18 @@ function Projects() {
       viewport={{ once: true, amount: 0.2 }}
     >
       <div className="container">
-        <h3>Projects</h3>
+        <div className="wg-row">
+          <div className="section-heading-col">
+            <h3>Projects</h3>
+          </div>
 
-        <div className="project-grid">
-          {projects.map((project) => (
-            <ProjectCard key={project.title} {...project} />
-          ))}
+          <div className="section-content-col">
+            <div className="project-grid">
+              {projects.map((project) => (
+                <ProjectCard key={project.title} {...project} />
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </motion.section>

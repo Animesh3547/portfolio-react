@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FiFileText, FiClock } from "react-icons/fi";
+import { FiFileText, FiClock, FiExternalLink } from "react-icons/fi";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 15 },
@@ -21,16 +21,30 @@ function ResearchPrototypes() {
       viewport={{ once: true, amount: 0.1 }}
     >
       <div className="container">
-        <h3>Research Prototype</h3>
+        <div className="wg-row">
+          <div className="section-heading-col">
+            <h3>Research Prototype</h3>
+          </div>
 
-        <div className="featured-card research-card">
+          <div className="section-content-col">
+            <div className="featured-card research-card">
           <div className="card-top-meta">
             <span className="card-badge research-badge">
               <FiFileText style={{ marginRight: "4px" }} /> COMPUTATIONAL SURROGATE STUDY
             </span>
-            <span className="research-status-tag">
-              <FiClock style={{ marginRight: "4px" }} /> Simulation Phase
-            </span>
+            <div className="card-top-actions">
+              <span className="research-status-tag">
+                <FiClock style={{ marginRight: "4px" }} /> Simulation Phase
+              </span>
+              <a
+                href="https://github.com/Animesh3547/ML_Surrogate"
+                target="_blank"
+                rel="noreferrer"
+                className="card-meta-link"
+              >
+                GitHub Repository <FiExternalLink />
+              </a>
+            </div>
           </div>
 
           <h4>Adaptive SMA-Based Propeller Pitch Control System</h4>
@@ -76,16 +90,29 @@ function ResearchPrototypes() {
           </div>
 
           <div className="featured-block">
-            <h5>Research Status</h5>
+            <h5>Research Status &amp; Next Milestone</h5>
             <p>
               Literature review, mathematical modeling, simulation, and
               machine-learning experimentation are currently in progress.
-              Physical implementation and experimental validation have not yet
-              been completed.
+              Next milestone: benchtop physical implementation and
+              experimental validation.
             </p>
+          </div>
+
+          <div className="featured-block">
+            <h5>Repository</h5>
+            <a
+              href="https://github.com/Animesh3547/ML_Surrogate"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View GitHub Repository →
+            </a>
           </div>
         </div>
 
+          </div>
+        </div>
       </div>
     </motion.section>
   );

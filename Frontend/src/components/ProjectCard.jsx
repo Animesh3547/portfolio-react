@@ -12,7 +12,7 @@ function ProjectCard({ title, description, link }) {
       <h4>{title}</h4>
       <p>{description}</p>
 
-      <a href={link} target="_blank" rel="noreferrer">
+      <a href={link} target="_blank" rel="noreferrer" className="btn-outline-primary">
         View Project →
       </a>
     </motion.div>
